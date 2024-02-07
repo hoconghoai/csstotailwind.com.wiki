@@ -1,6 +1,6 @@
 Welcome to the [csstotailwind.com](https://csstotailwind.com), a fast & free tool to convert your CSS classes to Tailwind classes.
 * Simple to use: Just input your css classes & html (optional) and get the results.
-* Supports over 7500 Tailwind classes, arbitrary classes, breakpoints and media query, Pseudo-classes (like :hover, :focus, :first-child, :required) and Pseudo-elements (like ::before, ::after, ::placeholder, ::selection) (See details below).
+* Supports over 7500 Tailwind classes, arbitrary classes, breakpoints and media query, Pseudo-classes (like :hover, :focus, :first-child, :required) and Pseudo-elements (like ::before, ::after, ::placeholder, ::selection) ([See details below](https://github.com/hoconghoai/csstotailwind.com/wiki#classes)).
 * Multiple suggestes results: If your class can be converted into different Tailwind classes.
 * Replace your classes with Tailwind classes in your html.
 * Fast conversion: Because all Tailwind classes are indexed, the tool searches and responds to you immediately.
@@ -206,6 +206,103 @@ Class | Normal | Arbitrary
 **Accessibility**
 [Screen Readers](https://tailwindcss.com/docs/screen-readers) | $${\color{red}&#10006;}$$ |  
 [Forced Color Adjust](https://tailwindcss.com/docs/forced-color-adjust) | $${\color{green}&#x2714;}$$ |  
+
+
+
+</body>
+
+</html>
+
+### Modifier
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/hoai.ho/AppData/Local/Packages/oice_16_974fa576_32c1d314_1e2f/AC/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/hoai.ho/AppData/Local/Packages/oice_16_974fa576_32c1d314_1e2f/AC/Temp/msohtmlclip1/01/clip_filelist.xml">
+
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+Modifier | Support | Arbitrary
+-- | -- | --
+Pseudo-class   reference
+hover | v |  
+focus | v |  
+focus-within | v |  
+focus-visible | v |  
+active | v |  
+target | v |  
+first | v |  
+last | v |  
+only | v |  
+odd | v |  
+even | v |  
+first-of-type | v |  
+last-of-type | v |  
+only-of-type | v |  
+empty | v |  
+disabled | v |  
+enabled | v |  
+checked | v |  
+indeterminate | v |  
+default | v |  
+required | v |  
+valid | v |  
+invalid | v |  
+in-range | v |  
+out-of-range | v |  
+placeholder-shown | v |  
+autofill | v |  
+read-only | v |  
+group-{modifier} | x | x
+peer-{modifier} | x | x
+*-{modifier} | x | x
+has-{modifier} | x | x
+Pseudo-elements
+before | v | x
+after | v | x
+placeholder | v |  
+file | v |  
+marker | v |  
+selection | v |  
+first-line | v |  
+first-letter | v |  
+backdrop | v |  
+Media and feature   queries
+sm | v | x
+md | v | x
+lg | v | x
+xl | v | x
+2xl | v | x
+max-sm | v | x
+max-md | v | x
+max-lg | v | x
+max-xl | v | x
+max-2xl | v | x
+dark | x |  
+motion-reduce | x |  
+contrast-more | v |  
+contrast-less | v |  
+forced-colors | x |  
+portrait | v |  
+landscape | v |  
+print | x |  
+supports-[...] | x |  
+aria-* | x |  
+data-* | x |  
+rtl and ltr | x |  
+open | x |  
+close | x |  
 
 
 
