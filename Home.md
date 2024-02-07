@@ -151,7 +151,7 @@ Class | Normal | Arbitrary
 [Blur ](https://tailwindcss.com/docs/blur)| $${\color{green}&#x2714;}$$ | $${\color{green}&#x2714;}$$
 [Brightness ](https://tailwindcss.com/docs/brightness)| $${\color{green}&#x2714;}$$ | $${\color{green}&#x2714;}$$
 [Contrast ](https://tailwindcss.com/docs/contrast)| $${\color{green}&#x2714;}$$ | $${\color{green}&#x2714;}$$
-[Drop Shadow](https://tailwindcss.com/docs/drop-shadow) | x | x
+[Drop Shadow](https://tailwindcss.com/docs/drop-shadow) | $${\color{red}&#10006;}$$ | $${\color{red}&#10006;}$$
 [Grayscale ](https://tailwindcss.com/docs/grayscale)| $${\color{green}&#x2714;}$$ | $${\color{green}&#x2714;}$$
 [Hue Rotate](https://tailwindcss.com/docs/hue-rotate) | $${\color{green}&#x2714;}$$ | $${\color{green}&#x2714;}$$
 [Invert ](https://tailwindcss.com/docs/invert)| $${\color{green}&#x2714;}$$ | $${\color{green}&#x2714;}$$
