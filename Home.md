@@ -168,7 +168,7 @@ Class | Normal | Arbitrary
 [Backdrop Sepia](https://tailwindcss.com/docs/backdrop-sepia) | $${\color{green}&#x2714;}$$ | $${\color{green}&#x2714;}$$
 ***** | **Tables** | *****
 [Border Collapse](https://tailwindcss.com/docs/border-collapse) | $${\color{green}&#x2714;}$$ |  
-[Border Spacing](https://tailwindcss.com/docs/border-spacing) | $${\color{green}&#x2714;}$$     (Excluded: border-spacing-x-…, border-spacing-y-...) | $${\color{green}&#x2713;}$$
+[Border Spacing](https://tailwindcss.com/docs/border-spacing) | $${\color{green}&#x2714;}$$     (Excluded: border-spacing-x-…, border-spacing-y-...) | $${\color{green}&#x2714;}$$
 [Table Layout](https://tailwindcss.com/docs/table-layout) | $${\color{green}&#x2714;}$$ |  
 [Caption Side](https://tailwindcss.com/docs/caption-side) | $${\color{green}&#x2714;}$$ |  
 ***** | **Transitions &   Animation** | *****
@@ -198,7 +198,7 @@ Class | Normal | Arbitrary
 [Scroll Snap Type](https://tailwindcss.com/docs/scroll-snap-type) | x |  
 [Touch Action](https://tailwindcss.com/docs/touch-action) | $${\color{green}&#x2714;}$$ |  
 [User Select](https://tailwindcss.com/docs/user-select) | $${\color{green}&#x2714;}$$ |  
-[Will Change](https://tailwindcss.com/docs/will-change) | $${\color{green}&#x2714;}$$ | $${\color{green}&#x271x27143;}$$
+[Will Change](https://tailwindcss.com/docs/will-change) | $${\color{green}&#x2714;}$$ | $${\color{green}&#x2714;}$$
 ***** | **SVG** | *****
 [Fill ](https://tailwindcss.com/docs/fill)| $${\color{green}&#x2714;}$$ | $${\color{green}&#x2714;}$$
 [Stroke ](https://tailwindcss.com/docs/stroke)| $${\color{green}&#x2714;}$$ | $${\color{green}&#x2714;}$$
