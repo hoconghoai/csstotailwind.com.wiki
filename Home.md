@@ -29,183 +29,183 @@ href="file:///C:/Users/hoai.ho/AppData/Local/Packages/oice_16_974fa576_32c1d314_
 Class | Normal | Arbitrary
 -- | -- | --
 ***** | **Layout** | *****
-Aspect _Ratio | v | v
-Container | x |  
-Columns | v | v
-Break After | v |  
-Break Before | v |  
-Break Inside | v |  
-Box Decoration Break | v |  
-Box Sizing | v |  
-Display | v |  
-Floats | v |  
-Clear | v |  
-Isolation | v |  
-Object Fit | v |  
-Object Position | v | v
-Overflow | v |  
-Overscroll Behavior | v |  
-Position | v |  
-Top / Right /   Bottom / Left | v | v
-Visibility | v |  
-Z-Index | v | v
+[Aspect Ratio](https://tailwindcss.com/docs/aspect-ratio) | v | v
+[Container](https://tailwindcss.com/docs/container) | x |  
+[Columns](https://tailwindcss.com/docs/columns) | v | v
+[Break After](https://tailwindcss.com/docs/break-after) | v |  
+[Break Before](https://tailwindcss.com/docs/break-before) | v |  
+[Break Inside](https://tailwindcss.com/docs/break-inside) | v |  
+[Box Decoration Break](https://tailwindcss.com/docs/box-decoration-break) | v |  
+[Box Sizing](https://tailwindcss.com/docs/box-sizing) | v |  
+[Display ](https://tailwindcss.com/docs/display)| v |  
+[Floats](https://tailwindcss.com/docs/float) | v |  
+[Clear](https://tailwindcss.com/docs/clear) | v |  
+[Isolation ](https://tailwindcss.com/docs/isolation)| v |  
+[Object Fit](https://tailwindcss.com/docs/object-fit) | v |  
+[Object Position](https://tailwindcss.com/docs/object-position) | v | v
+[Overflow ](https://tailwindcss.com/docs/overflow)| v |  
+[Overscroll Behavior](https://tailwindcss.com/docs/overscroll-behavior) | v |  
+[Position ](https://tailwindcss.com/docs/position)| v |  
+[Top / Right /   Bottom / Left](https://tailwindcss.com/docs/top-right-bottom-left) | v | v
+[Visibility ](https://tailwindcss.com/docs/visibility)| v |  
+[Z-Index](https://tailwindcss.com/docs/z-index) | v | v
 ***** | **Place Self** | *****
-Flex Basis | v | v
-Flex Direction | v |  
-Flex Wrap | v |  
-Flex | v | v
-Flex Grow | v | v
-Flex Shrink | v | v
-Order | v | v
-Grid Template   Columns | v | v
-Grid Column Start / End | v | v
-Grid Template Rows | v | v
-Grid Row Start / End | v | v
-Grid Auto Flow | v |  
-Grid Auto Columns | v | v
-Grid Auto Rows | v | v
-Gap | v | v
-Justify Content | v |  
-Justify Items | v |  
-Justify Self | v |  
-Align Content | v |  
-Align Items | v |  
-Align Self | v |  
-Place Content | v |  
-Place Items | v |  
-Place Self | v |  
+[Flex Basis](https://tailwindcss.com/docs/flex-basis) | v | v
+[Flex Direction](https://tailwindcss.com/docs/flex-direction) | v |  
+[Flex Wrap](https://tailwindcss.com/docs/flex-wrap) | v |  
+[Flex ](https://tailwindcss.com/docs/flex)| v | v
+[Flex Grow](https://tailwindcss.com/docs/flex-grow) | v | v
+[Flex Shrink](https://tailwindcss.com/docs/flex-shrink) | v | v
+[Order ](https://tailwindcss.com/docs/order)| v | v
+[Grid Template   Columns](https://tailwindcss.com/docs/grid-template-columns) | v | v
+[Grid Column Start / End](https://tailwindcss.com/docs/grid-column) | v | v
+[Grid Template Rows](https://tailwindcss.com/docs/grid-template-rows) | v | v
+[Grid Row Start / End](https://tailwindcss.com/docs/grid-row) | v | v
+[Grid Auto Flow](https://tailwindcss.com/docs/grid-auto-flow) | v |  
+[Grid Auto Columns](https://tailwindcss.com/docs/grid-auto-columns) | v | v
+[Grid Auto Rows](https://tailwindcss.com/docs/grid-auto-rows) | v | v
+[Gap ](https://tailwindcss.com/docs/gap)| v | v
+[Justify Content](https://tailwindcss.com/docs/justify-content) | v |  
+[Justify Items](https://tailwindcss.com/docs/justify-items) | v |  
+[Justify Self](https://tailwindcss.com/docs/justify-self) | v |  
+[Align Content](https://tailwindcss.com/docs/align-content) | v |  
+[Align Items](https://tailwindcss.com/docs/align-items) | v |  
+[Align Self](https://tailwindcss.com/docs/align-self) | v |  
+[Place Content](https://tailwindcss.com/docs/place-content) | v |  
+[Place Items](https://tailwindcss.com/docs/place-items) | v |  
+[Place Self](https://tailwindcss.com/docs/place-self) | v |  
 ***** | **Spacing** | *****
-Padding | v | v
-Margin | v | v
-Space Between | x | x
+[Padding ](https://tailwindcss.com/docs/padding)| v | v
+[Margin ](https://tailwindcss.com/docs/margin)| v | v
+[Space Between](https://tailwindcss.com/docs/space) | x | x
 ***** | **Sizing** | *****
-Width | v | v
-Min-Width | v | v
-Max-Width | v | v
-Height | v | v
-Min-Height | v | v
-Max-Height | v | v
-Size | v | v
+[Width ](https://tailwindcss.com/docs/width)| v | v
+[Min-Width](https://tailwindcss.com/docs/min-width) | v | v
+[Max-Width](https://tailwindcss.com/docs/max-width) | v | v
+[Height ](https://tailwindcss.com/docs/height)| v | v
+[Min-Height](https://tailwindcss.com/docs/min-height) | v | v
+[Max-Height](https://tailwindcss.com/docs/max-height) | v | v
+[Size](https://tailwindcss.com/docs/size) | v | v
 ***** | **Typography** | *****
-Font Family | v | v
-Font Size | v | v
-Font Smoothing | v |  
-Font Style | v |  
-Font Weight | v | v
-Font Variant Numeric | v |  
-Letter Spacing | v | v
-Line Clamp | x | x
-Line Height | v | v
-List Style Image | v | v
-List Style Position | v |  
-List Style Type | v | v
-Text Align | v | v
-Text Color | v | v
-Text Decoration | v |  
-Text Decoration   Color | v | v
-Text Decoration   Style | v |  
-Text Decoration   Thickness | v | v
-Text Underline   Offset | v | v
-Text Transform | v |  
-Text Overflow | v     (Excluded: truncate) |  
-Text Wrap | v |  
-Text Indent | v | v
-Vertical Align | v | v
-Whitespace | v |  
-Word Break | v |  
-Hyphens | v |  
-Content | v | v
+[Font Family](https://tailwindcss.com/docs/font-family) | v | v
+[Font Size](https://tailwindcss.com/docs/font-size) | v | v
+[Font Smoothing](https://tailwindcss.com/docs/font-smoothing) | v |  
+[Font Style](https://tailwindcss.com/docs/font-style) | v |  
+[Font Weight](https://tailwindcss.com/docs/font-weight) | v | v
+[Font Variant Numeric](https://tailwindcss.com/docs/font-variant-numeric) | v |  
+[Letter Spacing ](https://tailwindcss.com/docs/letter-spacing)| v | v
+[Line Clamp ](https://tailwindcss.com/docs/line-clamp)| x | x
+[Line Height](https://tailwindcss.com/docs/line-height) | v | v
+[List Style Image](https://tailwindcss.com/docs/list-style-image) | v | v
+[List Style Position](https://tailwindcss.com/docs/list-style-position) | v |  
+[List Style Type](https://tailwindcss.com/docs/list-style-type) | v | v
+[Text Align](https://tailwindcss.com/docs/text-align) | v | v
+[Text Color](https://tailwindcss.com/docs/text-color) | v | v
+[Text Decoration](https://tailwindcss.com/docs/text-decoration) | v |  
+[Text Decoration   Color](https://tailwindcss.com/docs/text-decoration-color) | v | v
+[Text Decoration   Style](https://tailwindcss.com/docs/text-decoration-style) | v |  
+[Text Decoration   Thickness](https://tailwindcss.com/docs/text-decoration-thickness) | v | v
+[Text Underline   Offset](https://tailwindcss.com/docs/text-underline-offset) | v | v
+[Text Transform](https://tailwindcss.com/docs/text-transform) | v |  
+[Text Overflow](https://tailwindcss.com/docs/text-overflow) | v     (Excluded: truncate) |  
+[Text Wrap](https://tailwindcss.com/docs/text-wrap) | v |  
+[Text Indent](https://tailwindcss.com/docs/text-indent) | v | v
+[Vertical Align](https://tailwindcss.com/docs/vertical-align) | v | v
+[Whitespace ](https://tailwindcss.com/docs/whitespace)| v |  
+[Word Break](https://tailwindcss.com/docs/word-break) | v |  
+[Hyphens ](https://tailwindcss.com/docs/hyphens)| v |  
+[Content](https://tailwindcss.com/docs/content)| v | v
 ***** | **Backgrounds** | *****
-Background   Attachment | v |  
-Background Clip | v |  
-Background Color | v | v
-Background Origin | v |  
-Background Position | v | v
-Background Repeat | v |  
-Background Size | v | x
-Background Image | Only bg-none | v
-Gradient Color Stops | x | x
+[Background   Attachment](https://tailwindcss.com/docs/background-attachment) | v |  
+[Background Clip](https://tailwindcss.com/docs/background-clip) | v |  
+[Background Color](https://tailwindcss.com/docs/background-color) | v | v
+[Background Origin](https://tailwindcss.com/docs/background-origin) | v |  
+[Background Position](https://tailwindcss.com/docs/background-position) | v | v
+[Background Repeat](https://tailwindcss.com/docs/background-repeat) | v |  
+[Background Size](https://tailwindcss.com/docs/background-size) | v | x
+[Background Image](https://tailwindcss.com/docs/background-image) | Only bg-none | v
+[Gradient Color Stops](https://tailwindcss.com/docs/gradient-color-stops) | x | x
 ***** | **Borders** | *****
-Border Radius | v | v
-Border Width | v | v
-Border Color | v | v
-Border Style | v |  
-Divide Width | x | x
-Divide Color | x | x
-Divide Style | x |  
-Outline Width | v | v
-Outline Color | v | v
-Outline Style | v |  
-Outline Offset | v |  
-Ring Width | x | x
-Ring Color | x | x
-Ring Offset Width | x | x
-Ring Offset Color | x | x
+[Border Radius](https://tailwindcss.com/docs/border-radius) | v | v
+[Border Width](https://tailwindcss.com/docs/border-width) | v | v
+[Border Color](https://tailwindcss.com/docs/border-color) | v | v
+[Border Style](https://tailwindcss.com/docs/border-style) | v |  
+[Divide Width](https://tailwindcss.com/docs/divide-width) | x | x
+[Divide Color](https://tailwindcss.com/docs/divide-color) | x | x
+[Divide Style](https://tailwindcss.com/docs/divide-style) | x |  
+[Outline Width](https://tailwindcss.com/docs/outline-width) | v | v
+[Outline Color](https://tailwindcss.com/docs/outline-color) | v | v
+[Outline Style](https://tailwindcss.com/docs/outline-style) | v |  
+[Outline Offset](https://tailwindcss.com/docs/outline-offset) | v |  
+[Ring Width](https://tailwindcss.com/docs/ring-width) | x | x
+[Ring Color](https://tailwindcss.com/docs/ring-color) | x | x
+[Ring Offset Width](https://tailwindcss.com/docs/ring-offset-width) | x | x
+[Ring Offset Color](https://tailwindcss.com/docs/ring-offset-color) | x | x
 ***** | **Effects** | *****
-Box Shadow | x | x
-Box Shadow Color | x | x
-Opacity | v | v
-Mix Blend Mode | v |  
-Background Blend   Mode | v |  
+[Box Shadow](https://tailwindcss.com/docs/box-shadow) | x | x
+[Box Shadow Color](https://tailwindcss.com/docs/box-shadow-color) | x | x
+[Opacity ](https://tailwindcss.com/docs/opacity)| v | v
+[Mix Blend Mode](https://tailwindcss.com/docs/mix-blend-mode) | v |  
+[Background Blend   Mode ](https://tailwindcss.com/docs/background-blend-mode)| v |  
 ***** | **Filters** | *****
-Blur | v | v
-Brightness | v | v
-Contrast | v | v
-Drop Shadow | x | x
-Grayscale | v | v
-Hue Rotate | v | v
-Invert | v | v
-Saturate | v | v
-Sepia | v | v
-Backdrop Blur | v | v
-Backdrop Brightness | v | v
-Backdrop Contrast | v | v
-Backdrop Grayscale | v | v
-Backdrop Hue Rotate | v | v
-Backdrop Invert | v | v
-Backdrop Opacity | v | v
-Backdrop Saturate | v | v
-Backdrop Sepia | v | v
+[Blur ](https://tailwindcss.com/docs/blur)| v | v
+[Brightness ](https://tailwindcss.com/docs/brightness)| v | v
+[Contrast ](https://tailwindcss.com/docs/contrast)| v | v
+[Drop Shadow](https://tailwindcss.com/docs/drop-shadow) | x | x
+[Grayscale ](https://tailwindcss.com/docs/grayscale)| v | v
+[Hue Rotate](https://tailwindcss.com/docs/hue-rotate) | v | v
+[Invert ](https://tailwindcss.com/docs/invert)| v | v
+[Saturate ](https://tailwindcss.com/docs/saturate)| v | v
+[Sepia ](https://tailwindcss.com/docs/sepia)| v | v
+[Backdrop Blur ](https://tailwindcss.com/docs/backdrop-blur)| v | v
+[Backdrop Brightness](https://tailwindcss.com/docs/backdrop-brightness) | v | v
+[Backdrop Contrast](https://tailwindcss.com/docs/backdrop-contrast) | v | v
+[Backdrop Grayscale](https://tailwindcss.com/docs/backdrop-grayscale) | v | v
+[Backdrop Hue Rotate](https://tailwindcss.com/docs/backdrop-hue-rotate) | v | v
+[Backdrop Invert](https://tailwindcss.com/docs/backdrop-invert) | v | v
+[Backdrop Opacity ](https://tailwindcss.com/docs/backdrop-opacity)| v | v
+[Backdrop Saturate](https://tailwindcss.com/docs/backdrop-saturate) | v | v
+[Backdrop Sepia](https://tailwindcss.com/docs/backdrop-sepia) | v | v
 ***** | **Tables** | *****
-Border Collapse | v |  
-Border Spacing | v     (Excluded: border-spacing-x-…, border-spacing-y-...) | v
-Table Layout | v |  
-Caption Side | v |  
+[Border Collapse](https://tailwindcss.com/docs/border-collapse) | v |  
+[Border Spacing](https://tailwindcss.com/docs/border-spacing) | v     (Excluded: border-spacing-x-…, border-spacing-y-...) | v
+[Table Layout](https://tailwindcss.com/docs/table-layout) | v |  
+[Caption Side](https://tailwindcss.com/docs/caption-side) | v |  
 ***** | **Transitions &   Animation** | *****
-Transition Property | x | x
-Transition Duration | v | v
-Transition   Timing Function | v | v
-Transition Delay | v | v
-Animation | x | x
+[Transition Property](https://tailwindcss.com/docs/transition-property) | x | x
+[Transition Duration ](https://tailwindcss.com/docs/transition-duration)| v | v
+[Transition   Timing Function](https://tailwindcss.com/docs/transition-timing-function) | v | v
+[Transition Delay](https://tailwindcss.com/docs/transition-delay) | v | v
+[Animation ](https://tailwindcss.com/docs/animation)| x | x
 ***** | **Transforms** | *****
-Scale | v | v
-Rotate | v | v
-Translate | v | v
-Skew | v | v
-Transform Origin | v | v
+[Scale ](https://tailwindcss.com/docs/scale)| v | v
+[Rotate ](https://tailwindcss.com/docs/rotate)| v | v
+[Translate](https://tailwindcss.com/docs/translate) | v | v
+[Skew ](https://tailwindcss.com/docs/skew)| v | v
+[Transform Origin](https://tailwindcss.com/docs/transform-origin) | v | v
 ***** | **Interactivity** | *****
-Accent Color | v | v
-Appearance | v |  
-Cursor | v | x
-Caret Color | v | v
-Pointer Events | v |  
-Resize | v |  
-Scroll Behavior | v |  
-Scroll Margin | v | v
-Scroll Padding | v | v
-Scroll Snap Align | v | v
-Scroll Snap Stop | v | v
-Scroll Snap Type | x |  
-Touch Action | v |  
-User Select | v |  
-Will Change | v | v
+[Accent Color](https://tailwindcss.com/docs/accent-color) | v | v
+[Appearance ](https://tailwindcss.com/docs/appearance)| v |  
+[Cursor ](https://tailwindcss.com/docs/cursor)| v | x
+[Caret Color](https://tailwindcss.com/docs/caret-color) | v | v
+[Pointer Events](https://tailwindcss.com/docs/pointer-events) | v |  
+[Resize ](https://tailwindcss.com/docs/resize)| v |  
+[Scroll Behavior](https://tailwindcss.com/docs/scroll-behavior) | v |  
+[Scroll Margin](https://tailwindcss.com/docs/scroll-margin) | v | v
+[Scroll Padding](https://tailwindcss.com/docs/scroll-padding) | v | v
+[Scroll Snap Align](https://tailwindcss.com/docs/scroll-snap-align) | v | v
+[Scroll Snap Stop](https://tailwindcss.com/docs/scroll-snap-stop) | v | v
+[Scroll Snap Type](https://tailwindcss.com/docs/scroll-snap-type) | x |  
+[Touch Action](https://tailwindcss.com/docs/touch-action) | v |  
+[User Select](https://tailwindcss.com/docs/user-select) | v |  
+[Will Change](https://tailwindcss.com/docs/will-change) | v | v
 ***** | **SVG** | *****
-Fill | v | v
-Stroke | v | v
-Stroke Width | v | v
+[Fill ](https://tailwindcss.com/docs/fill)| v | v
+[Stroke ](https://tailwindcss.com/docs/stroke)| v | v
+[Stroke Width](https://tailwindcss.com/docs/stroke-width) | v | v
 **Accessibility**
-Screen Readers | x |  
-Forced Color Adjust | v |  
+[Screen Readers](https://tailwindcss.com/docs/screen-readers) | x |  
+[Forced Color Adjust](https://tailwindcss.com/docs/forced-color-adjust) | v |  
 
 
 
