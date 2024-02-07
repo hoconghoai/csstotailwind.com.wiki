@@ -29,17 +29,17 @@ href="file:///C:/Users/hoai.ho/AppData/Local/Packages/oice_16_974fa576_32c1d314_
 Class | Normal | Arbitrary
 -- | -- | --
 ***** | **Layout** | *****
-[Aspect Ratio](https://tailwindcss.com/docs/aspect-ratio) | v | v
+[Aspect Ratio](https://tailwindcss.com/docs/aspect-ratio) | $${\color{green}&#x2713;}$$ | $${\color{green}&#x2713;}$$
 [Container](https://tailwindcss.com/docs/container) | x |  
-[Columns](https://tailwindcss.com/docs/columns) | v | v
-[Break After](https://tailwindcss.com/docs/break-after) | v |  
-[Break Before](https://tailwindcss.com/docs/break-before) | v |  
-[Break Inside](https://tailwindcss.com/docs/break-inside) | v |  
-[Box Decoration Break](https://tailwindcss.com/docs/box-decoration-break) | v |  
-[Box Sizing](https://tailwindcss.com/docs/box-sizing) | v |  
-[Display ](https://tailwindcss.com/docs/display)| v |  
-[Floats](https://tailwindcss.com/docs/float) | v |  
-[Clear](https://tailwindcss.com/docs/clear) | v |  
+[Columns](https://tailwindcss.com/docs/columns) | $${\color{green}&#x2713;}$$ | $${\color{green}&#x2713;}$$
+[Break After](https://tailwindcss.com/docs/break-after) | $${\color{green}&#x2713;}$$ |  
+[Break Before](https://tailwindcss.com/docs/break-before) | $${\color{green}&#x2713;}$$ |  
+[Break Inside](https://tailwindcss.com/docs/break-inside) | $${\color{green}&#x2713;}$$ |  
+[Box Decoration Break](https://tailwindcss.com/docs/box-decoration-break) | $${\color{green}&#x2713;}$$ |  
+[Box Sizing](https://tailwindcss.com/docs/box-sizing) | $${\color{green}&#x2713;}$$ |  
+[Display ](https://tailwindcss.com/docs/display)| $${\color{green}&#x2713;}$$ |  
+[Floats](https://tailwindcss.com/docs/float) | $${\color{green}&#x2713;}$$ |  
+[Clear](https://tailwindcss.com/docs/clear) | $${\color{green}&#x2713;}$$ |  
 [Isolation ](https://tailwindcss.com/docs/isolation)| v |  
 [Object Fit](https://tailwindcss.com/docs/object-fit) | v |  
 [Object Position](https://tailwindcss.com/docs/object-position) | v | v
