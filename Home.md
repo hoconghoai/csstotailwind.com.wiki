@@ -203,7 +203,7 @@ Class | Normal | Arbitrary
 [Fill ](https://tailwindcss.com/docs/fill)| $${\color{green}&#x2714;}$$ | $${\color{green}&#x2714;}$$
 [Stroke ](https://tailwindcss.com/docs/stroke)| $${\color{green}&#x2714;}$$ | $${\color{green}&#x2714;}$$
 [Stroke Width](https://tailwindcss.com/docs/stroke-width) | $${\color{green}&#x2714;}$$ | $${\color{green}&#x2714;}$$
-**Accessibility**
+***** | **Accessibility** | *****
 [Screen Readers](https://tailwindcss.com/docs/screen-readers) | $${\color{red}&#10006;}$$ |  
 [Forced Color Adjust](https://tailwindcss.com/docs/forced-color-adjust) | $${\color{green}&#x2714;}$$ |  
 
@@ -235,74 +235,74 @@ href="file:///C:/Users/hoai.ho/AppData/Local/Packages/oice_16_974fa576_32c1d314_
 
 Modifier | Support | Arbitrary
 -- | -- | --
-Pseudo-class   reference
-hover | v |  
-focus | v |  
-focus-within | v |  
-focus-visible | v |  
-active | v |  
-target | v |  
-first | v |  
-last | v |  
-only | v |  
-odd | v |  
-even | v |  
-first-of-type | v |  
-last-of-type | v |  
-only-of-type | v |  
-empty | v |  
-disabled | v |  
-enabled | v |  
-checked | v |  
-indeterminate | v |  
-default | v |  
-required | v |  
-valid | v |  
-invalid | v |  
-in-range | v |  
-out-of-range | v |  
-placeholder-shown | v |  
-autofill | v |  
-read-only | v |  
-group-{modifier} | x | x
-peer-{modifier} | x | x
-*-{modifier} | x | x
-has-{modifier} | x | x
-Pseudo-elements
-before | v | x
-after | v | x
-placeholder | v |  
-file | v |  
-marker | v |  
-selection | v |  
-first-line | v |  
-first-letter | v |  
-backdrop | v |  
-Media and feature   queries
-sm | v | x
-md | v | x
-lg | v | x
-xl | v | x
-2xl | v | x
-max-sm | v | x
-max-md | v | x
-max-lg | v | x
-max-xl | v | x
-max-2xl | v | x
-dark | x |  
-motion-reduce | x |  
-contrast-more | v |  
-contrast-less | v |  
-forced-colors | x |  
-portrait | v |  
-landscape | v |  
-print | x |  
-supports-[...] | x |  
-aria-* | x |  
-data-* | x |  
-rtl and ltr | x |  
-open | x |  
-close | x |  
+***** | **Pseudo-class   reference** | *****
+hover | $${\color{green}&#x2714;}$$ |  
+focus | $${\color{green}&#x2714;}$$ |  
+focus-within | $${\color{green}&#x2714;}$$ |  
+focus-visible | $${\color{green}&#x2714;}$$ |  
+active | $${\color{green}&#x2714;}$$ |  
+target | $${\color{green}&#x2714;}$$ |  
+first | $${\color{green}&#x2714;}$$ |  
+last | $${\color{green}&#x2714;}$$ |  
+only | $${\color{green}&#x2714;}$$ |  
+odd | $${\color{green}&#x2714;}$$ |  
+even | $${\color{green}&#x2714;}$$ |  
+first-of-type | $${\color{green}&#x2714;}$$ |  
+last-of-type | $${\color{green}&#x2714;}$$ |  
+only-of-type | $${\color{green}&#x2714;}$$ |  
+empty | $${\color{green}&#x2714;}$$ |  
+disabled | $${\color{green}&#x2714;}$$ |  
+enabled | $${\color{green}&#x2714;}$$ |  
+checked | $${\color{green}&#x2714;}$$ |  
+indeterminate | $${\color{green}&#x2714;}$$ |  
+default | $${\color{green}&#x2714;}$$ |  
+required | $${\color{green}&#x2714;}$$ |  
+valid | $${\color{green}&#x2714;}$$ |  
+invalid | $${\color{green}&#x2714;}$$ |  
+in-range | $${\color{green}&#x2714;}$$ |  
+out-of-range | $${\color{green}&#x2714;}$$ |  
+placeholder-shown | $${\color{green}&#x2714;}$$ |  
+autofill | $${\color{green}&#x2714;}$$ |  
+read-only | $${\color{green}&#x2714;}$$ |  
+group-{modifier} | $${\color{red}&#10006;}$$ | $${\color{red}&#10006;}$$
+peer-{modifier} | $${\color{red}&#10006;}$$ | $${\color{red}&#10006;}$$
+*-{modifier} | $${\color{red}&#10006;}$$ | $${\color{red}&#10006;}$$
+has-{modifier} | $${\color{red}&#10006;}$$ | $${\color{red}&#10006;}$$
+***** | **Pseudo-elements** | *****
+before | $${\color{green}&#x2714;}$$ | $${\color{red}&#10006;}$$
+after | $${\color{green}&#x2714;}$$ | $${\color{red}&#10006;}$$
+placeholder | $${\color{green}&#x2714;}$$ |  
+file | $${\color{green}&#x2714;}$$ |  
+marker | $${\color{green}&#x2714;}$$ |  
+selection | $${\color{green}&#x2714;}$$ |  
+first-line | $${\color{green}&#x2714;}$$ |  
+first-letter | $${\color{green}&#x2714;}$$ |  
+backdrop | $${\color{green}&#x2714;}$$ |  
+***** | **Media and feature   queries** | *****
+sm | $${\color{green}&#x2714;}$$ | $${\color{red}&#10006;}$$
+md | $${\color{green}&#x2714;}$$ | $${\color{red}&#10006;}$$
+lg | $${\color{green}&#x2714;}$$ | $${\color{red}&#10006;}$$
+xl | $${\color{green}&#x2714;}$$ | $${\color{red}&#10006;}$$
+2xl | $${\color{green}&#x2714;}$$ | $${\color{red}&#10006;}$$
+max-sm | $${\color{green}&#x2714;}$$ | $${\color{red}&#10006;}$$
+max-md | $${\color{green}&#x2714;}$$ | $${\color{red}&#10006;}$$
+max-lg | $${\color{green}&#x2714;}$$ | $${\color{red}&#10006;}$$
+max-xl | $${\color{green}&#x2714;}$$ | $${\color{red}&#10006;}$$
+max-2xl | $${\color{green}&#x2714;}$$ | $${\color{red}&#10006;}$$
+dark | $${\color{red}&#10006;}$$ |  
+motion-reduce | $${\color{red}&#10006;}$$ |  
+contrast-more | $${\color{green}&#x2714;}$$ |  
+contrast-less | $${\color{green}&#x2714;}$$ |  
+forced-colors | $${\color{red}&#10006;}$$ |  
+portrait | $${\color{green}&#x2714;}$$ |  
+landscape | $${\color{green}&#x2714;}$$ |  
+print | $${\color{red}&#10006;}$$ |  
+supports-[...] | $${\color{red}&#10006;}$$ |  
+aria-* | $${\color{red}&#10006;}$$ |  
+data-* | $${\color{red}&#10006;}$$ |  
+rtl and ltr | $${\color{red}&#10006;}$$ |  
+open | $${\color{red}&#10006;}$$ |  
+close | $${\color{red}&#10006;}$$ |  
 
 
 
