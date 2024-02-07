@@ -30,7 +30,7 @@ Class | Normal | Arbitrary
 -- | -- | --
 ***** | **Layout** | *****
 [Aspect Ratio](https://tailwindcss.com/docs/aspect-ratio) | $${\color{green}&#x2714;}$$ | $${\color{green}&#x2714;}$$
-[Container](https://tailwindcss.com/docs/container) | x |  
+[Container](https://tailwindcss.com/docs/container) | $${\color{red}&#10006;}$$ |  
 [Columns](https://tailwindcss.com/docs/columns) | $${\color{green}&#x2714;}$$ | $${\color{green}&#x2714;}$$
 [Break After](https://tailwindcss.com/docs/break-after) | $${\color{green}&#x2714;}$$ |  
 [Break Before](https://tailwindcss.com/docs/break-before) | $${\color{green}&#x2714;}$$ |  
@@ -77,7 +77,7 @@ Class | Normal | Arbitrary
 ***** | **Spacing** | *****
 [Padding ](https://tailwindcss.com/docs/padding)| $${\color{green}&#x2714;}$$ | $${\color{green}&#x2714;}$$
 [Margin ](https://tailwindcss.com/docs/margin)| $${\color{green}&#x2714;}$$ | $${\color{green}&#x2714;}$$
-[Space Between](https://tailwindcss.com/docs/space) | x | x
+[Space Between](https://tailwindcss.com/docs/space) | $${\color{red}&#10006;}$$ | $${\color{red}&#10006;}$$
 ***** | **Sizing** | *****
 [Width ](https://tailwindcss.com/docs/width)| $${\color{green}&#x2714;}$$ | $${\color{green}&#x2714;}$$
 [Min-Width](https://tailwindcss.com/docs/min-width) | $${\color{green}&#x2714;}$$ | $${\color{green}&#x2714;}$$
@@ -94,7 +94,7 @@ Class | Normal | Arbitrary
 [Font Weight](https://tailwindcss.com/docs/font-weight) | $${\color{green}&#x2714;}$$ | $${\color{green}&#x2714;}$$
 [Font Variant Numeric](https://tailwindcss.com/docs/font-variant-numeric) | $${\color{green}&#x2714;}$$ |  
 [Letter Spacing ](https://tailwindcss.com/docs/letter-spacing)| $${\color{green}&#x2714;}$$ | $${\color{green}&#x2714;}$$
-[Line Clamp ](https://tailwindcss.com/docs/line-clamp)| x | x
+[Line Clamp ](https://tailwindcss.com/docs/line-clamp)| $${\color{red}&#10006;}$$ | $${\color{red}&#10006;}$$
 [Line Height](https://tailwindcss.com/docs/line-height) | $${\color{green}&#x2714;}$$ | $${\color{green}&#x2714;}$$
 [List Style Image](https://tailwindcss.com/docs/list-style-image) | $${\color{green}&#x2714;}$$ | $${\color{green}&#x2714;}$$
 [List Style Position](https://tailwindcss.com/docs/list-style-position) | $${\color{green}&#x2714;}$$ |  
@@ -122,7 +122,7 @@ Class | Normal | Arbitrary
 [Background Origin](https://tailwindcss.com/docs/background-origin) | $${\color{green}&#x2714;}$$ |  
 [Background Position](https://tailwindcss.com/docs/background-position) | $${\color{green}&#x2714;}$$ | $${\color{green}&#x2714;}$$
 [Background Repeat](https://tailwindcss.com/docs/background-repeat) | $${\color{green}&#x2714;}$$ |  
-[Background Size](https://tailwindcss.com/docs/background-size) | $${\color{green}&#x2714;}$$ | x
+[Background Size](https://tailwindcss.com/docs/background-size) | $${\color{green}&#x2714;}$$ | $${\color{red}&#10006;}$$
 [Background Image](https://tailwindcss.com/docs/background-image) | $${\color{green}&#x2714;}$$ (Only bg-none) | $${\color{green}&#x2714;}$$
 [Gradient Color Stops](https://tailwindcss.com/docs/gradient-color-stops) | $${\color{green}&#x2714;}$$ | $${\color{green}&#x2714;}$$
 ***** | **Borders** | *****
@@ -130,20 +130,20 @@ Class | Normal | Arbitrary
 [Border Width](https://tailwindcss.com/docs/border-width) | $${\color{green}&#x2714;}$$ | $${\color{green}&#x2714;}$$
 [Border Color](https://tailwindcss.com/docs/border-color) | $${\color{green}&#x2714;}$$ | $${\color{green}&#x2714;}$$
 [Border Style](https://tailwindcss.com/docs/border-style) | $${\color{green}&#x2714;}$$ |  
-[Divide Width](https://tailwindcss.com/docs/divide-width) | x | x
-[Divide Color](https://tailwindcss.com/docs/divide-color) | x | x
-[Divide Style](https://tailwindcss.com/docs/divide-style) | x |  
+[Divide Width](https://tailwindcss.com/docs/divide-width) | $${\color{red}&#10006;}$$ | $${\color{red}&#10006;}$$
+[Divide Color](https://tailwindcss.com/docs/divide-color) | $${\color{red}&#10006;}$$ | $${\color{red}&#10006;}$$
+[Divide Style](https://tailwindcss.com/docs/divide-style) | $${\color{red}&#10006;}$$ |  
 [Outline Width](https://tailwindcss.com/docs/outline-width) | $${\color{green}&#x2714;}$$ | $${\color{green}&#x2714;}$$
 [Outline Color](https://tailwindcss.com/docs/outline-color) | $${\color{green}&#x2714;}$$ | $${\color{green}&#x2714;}$$
 [Outline Style](https://tailwindcss.com/docs/outline-style) | $${\color{green}&#x2714;}$$ |  
 [Outline Offset](https://tailwindcss.com/docs/outline-offset) | $${\color{green}&#x2714;}$$ |  
-[Ring Width](https://tailwindcss.com/docs/ring-width) | x | x
-[Ring Color](https://tailwindcss.com/docs/ring-color) | x | x
-[Ring Offset Width](https://tailwindcss.com/docs/ring-offset-width) | x | x
-[Ring Offset Color](https://tailwindcss.com/docs/ring-offset-color) | x | x
+[Ring Width](https://tailwindcss.com/docs/ring-width) | $${\color{red}&#10006;}$$ | $${\color{red}&#10006;}$$
+[Ring Color](https://tailwindcss.com/docs/ring-color) | $${\color{red}&#10006;}$$ | $${\color{red}&#10006;}$$
+[Ring Offset Width](https://tailwindcss.com/docs/ring-offset-width) | $${\color{red}&#10006;}$$ | $${\color{red}&#10006;}$$
+[Ring Offset Color](https://tailwindcss.com/docs/ring-offset-color) | $${\color{red}&#10006;}$$ | $${\color{red}&#10006;}$$
 ***** | **Effects** | *****
-[Box Shadow](https://tailwindcss.com/docs/box-shadow) | x | x
-[Box Shadow Color](https://tailwindcss.com/docs/box-shadow-color) | x | x
+[Box Shadow](https://tailwindcss.com/docs/box-shadow) | $${\color{red}&#10006;}$$ | $${\color{red}&#10006;}$$
+[Box Shadow Color](https://tailwindcss.com/docs/box-shadow-color) | $${\color{red}&#10006;}$$ | $${\color{red}&#10006;}$$
 [Opacity ](https://tailwindcss.com/docs/opacity)| $${\color{green}&#x2714;}$$ | $${\color{green}&#x2714;}$$
 [Mix Blend Mode](https://tailwindcss.com/docs/mix-blend-mode) | $${\color{green}&#x2714;}$$ |  
 [Background Blend   Mode ](https://tailwindcss.com/docs/background-blend-mode)| $${\color{green}&#x2714;}$$ |  
@@ -172,11 +172,11 @@ Class | Normal | Arbitrary
 [Table Layout](https://tailwindcss.com/docs/table-layout) | $${\color{green}&#x2714;}$$ |  
 [Caption Side](https://tailwindcss.com/docs/caption-side) | $${\color{green}&#x2714;}$$ |  
 ***** | **Transitions &   Animation** | *****
-[Transition Property](https://tailwindcss.com/docs/transition-property) | x | x
+[Transition Property](https://tailwindcss.com/docs/transition-property) | $${\color{red}&#10006;}$$ | $${\color{red}&#10006;}$$
 [Transition Duration ](https://tailwindcss.com/docs/transition-duration)| $${\color{green}&#x2714;}$$ | $${\color{green}&#x2714;}$$
 [Transition   Timing Function](https://tailwindcss.com/docs/transition-timing-function) | $${\color{green}&#x2714;}$$ | $${\color{green}&#x2714;}$$
 [Transition Delay](https://tailwindcss.com/docs/transition-delay) | $${\color{green}&#x2714;}$$ | $${\color{green}&#x2714;}$$
-[Animation ](https://tailwindcss.com/docs/animation)| x | x
+[Animation ](https://tailwindcss.com/docs/animation)| $${\color{red}&#10006;}$$ | $${\color{red}&#10006;}$$
 ***** | **Transforms** | *****
 [Scale ](https://tailwindcss.com/docs/scale)| $${\color{green}&#x2714;}$$ | $${\color{green}&#x2714;}$$
 [Rotate ](https://tailwindcss.com/docs/rotate)| $${\color{green}&#x2714;}$$ | $${\color{green}&#x2714;}$$
@@ -186,7 +186,7 @@ Class | Normal | Arbitrary
 ***** | **Interactivity** | *****
 [Accent Color](https://tailwindcss.com/docs/accent-color) | $${\color{green}&#x2714;}$$ | $${\color{green}&#x2714;}$$
 [Appearance ](https://tailwindcss.com/docs/appearance)| $${\color{green}&#x2714;}$$ |  
-[Cursor ](https://tailwindcss.com/docs/cursor)| $${\color{green}&#x2714;}$$ | x
+[Cursor ](https://tailwindcss.com/docs/cursor)| $${\color{green}&#x2714;}$$ | $${\color{red}&#10006;}$$
 [Caret Color](https://tailwindcss.com/docs/caret-color) | $${\color{green}&#x2714;}$$ | $${\color{green}&#x2714;}$$
 [Pointer Events](https://tailwindcss.com/docs/pointer-events) | $${\color{green}&#x2714;}$$ |  
 [Resize ](https://tailwindcss.com/docs/resize)| $${\color{green}&#x2714;}$$ |  
@@ -195,7 +195,7 @@ Class | Normal | Arbitrary
 [Scroll Padding](https://tailwindcss.com/docs/scroll-padding) | $${\color{green}&#x2714;}$$ | $${\color{green}&#x2714;}$$
 [Scroll Snap Align](https://tailwindcss.com/docs/scroll-snap-align) | $${\color{green}&#x2714;}$$ | $${\color{green}&#x2714;}$$
 [Scroll Snap Stop](https://tailwindcss.com/docs/scroll-snap-stop) | $${\color{green}&#x2714;}$$ | $${\color{green}&#x2714;}$$
-[Scroll Snap Type](https://tailwindcss.com/docs/scroll-snap-type) | x |  
+[Scroll Snap Type](https://tailwindcss.com/docs/scroll-snap-type) | $${\color{red}&#10006;}$$ |  
 [Touch Action](https://tailwindcss.com/docs/touch-action) | $${\color{green}&#x2714;}$$ |  
 [User Select](https://tailwindcss.com/docs/user-select) | $${\color{green}&#x2714;}$$ |  
 [Will Change](https://tailwindcss.com/docs/will-change) | $${\color{green}&#x2714;}$$ | $${\color{green}&#x2714;}$$
@@ -204,7 +204,7 @@ Class | Normal | Arbitrary
 [Stroke ](https://tailwindcss.com/docs/stroke)| $${\color{green}&#x2714;}$$ | $${\color{green}&#x2714;}$$
 [Stroke Width](https://tailwindcss.com/docs/stroke-width) | $${\color{green}&#x2714;}$$ | $${\color{green}&#x2714;}$$
 **Accessibility**
-[Screen Readers](https://tailwindcss.com/docs/screen-readers) | x |  
+[Screen Readers](https://tailwindcss.com/docs/screen-readers) | $${\color{red}&#10006;}$$ |  
 [Forced Color Adjust](https://tailwindcss.com/docs/forced-color-adjust) | $${\color{green}&#x2714;}$$ |  
 
 
