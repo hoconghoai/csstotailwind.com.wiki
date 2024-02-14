@@ -4,7 +4,7 @@ Welcome to the [csstotailwind.com](https://csstotailwind.com), a fast & free too
 * Multiple suggestes results: If your class can be converted into different Tailwind classes.
 * Replace your classes with Tailwind classes in your html.
 * Fast conversion: Because all Tailwind classes are indexed, the tool searches and responds to you immediately.
-* Free forever. If you'd like to support me, please donate via [PayPal](https://paypal.com), thank you. 
+* Free forever. If you'd like to support me, please donate via [Buy Me A Coffee](https://www.buymeacoffee.com/hoconghoai), thank you. 
 
 ### Classes
 <html xmlns:v="urn:schemas-microsoft-com:vml"
